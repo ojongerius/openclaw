@@ -7,7 +7,7 @@
   "bugs": {
     "url": "https://github.com/openclaw/openclaw/issues"
   },
-  "license": "MIT",
+  "license": "Apache-2.0",
   "author": "",
   "repository": {
     "type": "git",
